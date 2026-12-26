@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+*.log
+.DS_Store
+assets/logo-128.b64
+src/ui/fonts.gen.css
+preview/

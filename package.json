@@ -1,0 +1,25 @@
+{
+  "name": "gozargah",
+  "version": "1.0.0",
+  "description": "Gozargah — a beautiful, free, censorship-resistant proxy panel on a single Cloudflare Worker. VLESS, Trojan and WARP subscriptions with multi-user quotas, anti-censorship presets and an in-browser clean-IP scanner.",
+  "homepage": "https://github.com/gozargahpanel/gozargah-panel",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node scripts/build.js",
+    "build:check": "npm run check && npm run build",
+    "dev": "wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250910.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.0.0"
+  }
+}

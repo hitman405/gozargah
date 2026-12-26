@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Gozargah Panel</title>
+<meta name="theme-color" content="#05060B"/>
+<link rel="icon" type="image/png" href="__LOGO__"/>
+<link rel="manifest" href="/manifest.json"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+</head>
+<body>
+
+<div id="gz-bg">
+  <div class="gz-blob gz-b1"></div>
+  <div class="gz-blob gz-b2"></div>
+  <div class="gz-blob gz-b3"></div>
+  <div class="gz-grid"></div>
+</div>
+
+<!-- ============ Auth screens ============ -->
+<div id="gz-auth" class="gz-center" hidden>
+  <div class="gz-auth-card gz-glass">
+    <img class="gz-auth-logo" src="__LOGO__" alt="Gozargah"/>
+    <h1 class="gz-gradient-text">Gozargah</h1>
+    <p class="gz-auth-sub" data-i18n="tagline"></p>
+
+    <form id="gz-setup-form" hidden>
+      <label class="gz-label" data-i18n="adminUser"></label>
+      <input class="gz-input" id="gz-setup-user" autocomplete="username" value="admin"/>
+      <label class="gz-label" data-i18n="adminPass"></label>
+      <input class="gz-input" id="gz-setup-pass" type="password" autocomplete="new-password"/>
+      <p class="gz-hint" data-i18n="setupHint"></p>
+      <button class="gz-btn gz-btn-primary gz-full" type="submit" data-i18n="createPanel"></button>
+    </form>
+
+    <form id="gz-login-form" hidden>
+      <label class="gz-label" data-i18n="adminUser"></label>
+      <input class="gz-input" id="gz-login-user" autocomplete="username"/>
+      <label class="gz-label" data-i18n="adminPass"></label>
+      <input class="gz-input" id="gz-login-pass" type="password" autocomplete="current-password"/>
+      <button class="gz-btn gz-btn-primary gz-full" type="submit" data-i18n="login"></button>
+    </form>
+
+    <div class="gz-auth-foot">
+      <button class="gz-btn-ghost" id="gz-lang-auth"></button>
+      <span class="gz-version">v1.0.0</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ App shell ============ -->
+<div id="gz-app" hidden>
+  <aside class="gz-side gz-glass" id="gz-side">
+    <div class="gz-brand">
+      <img src="__LOGO__" alt=""/>
+      <span class="gz-gradient-text">Gozargah</span>
+    </div>
+    <nav id="gz-nav"></nav>
+    <div class="gz-side-foot">
+      <button class="gz-btn-ghost" id="gz-lang-app"></button>
+      <button class="gz-btn-ghost gz-danger" id="gz-logout" data-i18n="logout"></button>
+    </div>
+  </aside>
+
+  <main class="gz-main">
+    <header class="gz-topbar">
+      <button class="gz-btn-ghost gz-only-mobile" id="gz-mobile-menu" aria-label="menu">&#9776;</button>
+      <h2 id="gz-page-title"></h2>
+      <div class="gz-topbar-end">
+        <span class="gz-chip" id="gz-req-chip" hidden></span>
+      </div>
+    </header>
+    <section id="gz-view" class="gz-view"></section>
+  </main>
+
+  <nav class="gz-tabbar gz-only-mobile gz-flex" id="gz-tabbar"></nav>
+</div>
+
+<div id="gz-modal-root"></div>
+<div id="gz-toast-root"></div>
+
+</body>
+</html>
